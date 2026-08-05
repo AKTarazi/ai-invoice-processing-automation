@@ -1,0 +1,24 @@
+# AI Invoice Processing Automation
+
+## Workflow Overview
+
+This project automates invoice processing from Google Drive using AI.
+
+## Workflow Steps
+
+1. Monitor Google Drive for new invoices
+2. Download invoice file
+3. Extract text using OCR.Space
+4. Extract invoice fields using Google Gemini
+5. Validate invoice
+6. Detect duplicates
+7. Route based on status
+8. Log results to Google Sheets
+9. Send email notifications
+
+## Possible Outcomes
+
+- Approved
+- Duplicate
+- Needs Human Review
+- OCR Failed
